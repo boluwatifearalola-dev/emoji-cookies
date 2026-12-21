@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta cgarset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EMOJI COOKIES</title>
+  <meta name="description" content="delicious cookies available for parties,events and the likes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cobalt: #6b3e26;
+      --marigold: #ffc22e;
+      --paper: #141826;
+      --ink :#141826;
+      --mist: #e6e9f7;
+    }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Figtree", system-ui, sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    h1, h2, h3 {
+      font-family: "Bricolage Grotesque", "Figtree", sans-serif;
+      line-height: 1.1;
+    }
+    a { color: inherit; }
+    a:focus-visible, .btn:focus-visible {
+      outline: 3px solid var(--marigold);
+      outline-offset: 3px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 1.25rem; }
+
+    /* Hero */
+    .hero {
+      background: var(--cobalt);
+      color: #fff;
+      padding: 3.5rem 0 4rem;
+    }
+    .hero .wrap {
+      display: grid;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 9vw, 4.2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      max-width: 14ch;
+    }
+    .hero p.lead {
+      margin-top: 1.25rem;
+      max-width: 34ch;
+      font-size: 1.15rem;
+      color: #dfe5ff
+    }
+    .name { font-weight: 600; margin-bottom: 1.5rem; color: var(--marigold); }
+    .btn {
+      display: inline-block;
+      margin-top: 1.75rem;
+      padding: 0.9rem 1.5rem;
+      background: var(--marigold);
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+    .btn:hover { background: #ffd05c; }
+
+    /* Sample site shown inside a phone frame */
+    .phone {
+      justify-self: center;
+      width: 230px;
+      background: var(--ink);
+      border-radius: 28px;
+      padding: 10px;
+    }
+    .screen {
+      background: #fff;
+      color: var(--ink);
+      border-radius: 20px;
+      overflow: hidden;
+      font-size: 0.78rem;
+      line-height: 1.4;
+    }
+    .screen .top { background: #0f7a45; color: #fff; padding: 1.1rem 0.9rem; }
+    .screen .top strong { display: block; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.1rem; }
+    .screen ul { list-style: none; padding: 0.8rem 0.9rem; }
+    .screen li { display: flex; justify-content: space-between; padding: 0.35rem 0; border-bottom: 1px solid var(--mist); }
+    .screen .order { margin: 0.2rem 0.9rem 0.9rem; background: #0f7a45; color: #fff; text-align: center; padding: 0.55rem; border-radius: 5px; font-weight: 6008
+    .sample-note { text-align: center; margin-top: 0.7rem; font-size: 0.85rem; color: #dfe5ff; }
+
+    /* Sections */
+    section { padding: 3.5rem 0; }
+    h2 { font-size: clamp(1.7rem, 6vw, 2.4rem); font-weight: 800; margin-bottom: 1.5rem; }
+
+    .offer { display: grid; gap: 1.75rem; }
+    .offer h3 { font-size: 1.25rem; margin-bottom: 0.3rem; }
+    .offer div { border-left: 5px solid var(--marigold); padding-left: 1rem; }
+
+    .work { background: var(--mist); }
+    .project { max-width: 560px; }
+    .project h3 { font-size: 1.3rem; margin-bottom: 0.4rem; }
+    .project a { font-weight: 600; }
+    .tags { margin-top: 0.6rem; color: #3c4366; }
+
+    .about p { max-width: 62ch; margin-bottom: 1rem; }
+
+    .contact { background: var(--ink); color: #fff; }
+    .contact p { max-width: 50ch; margin-bottom: 1rem; color: #d6d9ea; }
+    .contact a.link { color: var(--marigold); font-weight: 600; }
+
+    footer { padding: 1.5rem 0; text-align: center; font-size: 0.9rem; color:f5e6d3; }
+
+    @media (min-width: 760px) {
+      .hero .wrap { grid-template-columns: 1.3fr 1fr; }
+      .offer { grid-template-columns: repeat(3, 1fr); }
+    }
+    .hero {
+  background: var(--cookie brown);
+  color: pink;
+  padding: 2rem 1rem;
+}
+  </style>
+  </head>
+  <body>
+   <header class="hero">
+     <div class="wrap">
+     <p class="name"><strong>EMOJI COOKIES</strong></p>
+     <h1>Delicious cookies made for you!</h1>
+     <img src="cookies1
+     .jpg" alt="A fresh cookie">
+     <p class="lead">''Cookies that make you doubt your taste buds and make you crave for more''.</p>
+     </div>
+     
+
+    <section class="about">
+      <div class="wrap">
+        <h2>About us</h2>
+        <p>EMOJI COOKIES offers tasty and delicious cookies for events such as birthday parties, wedding ceremonies, baby showers and many more.
+<strong>EMOJI COOKIES</strong> is a blend of natural ingredients that gives you extra awwn!!</p>
+<p>Contact EMOJI COOKIES today and be ready to have a fun filled day with your loved ones.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Let's talk</h2>
+        <p>Tell us about your events and let us make it an evergreen experience with our COOKIES.</p>
+        <!-- CHANGE the number and email below -->
+        <p><a class="link" href="https://wa.me/234XXXXXXXXXX">WhatsApp me</a></p>
+        <p><a class="link" href="mailto:youremail@example.com">youremail@example.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">&copy; 2026 <strong>EMOJI COOKIES</strong></div>
+<footer></footer>
+</html>
+   </body>
